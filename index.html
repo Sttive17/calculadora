@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Calculadora</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <table class="calculadora">
+        <tr>
+            <td colspan="4">
+                <div class="pantalla-contenedor">
+                    <div id="historial"></div>
+                    <input type="text" id="display" disabled value="0">
+                </div>
+            </td>
+        </tr>
+        <tr>
+            <td><button id="potencia" class="btn btn-op">x^y</button></td>
+            <td><button id="radicacion" class="btn btn-op">√x</button></td>
+            <td><button id="porcentaje" class="btn btn-op">%</button></td>
+            <td><button id="reset" class="btn btn-op">C</button></td>
+        </tr>
+        <tr>
+            <td><button id="siete" class="btn btn-num">7</button></td>
+            <td><button id="ocho" class="btn btn-num">8</button></td>
+            <td><button id="nueve" class="btn btn-num">9</button></td>
+            <td><button id="division" class="btn btn-op">÷</button></td>
+        </tr>
+        <tr>
+            <td><button id="cuatro" class="btn btn-num">4</button></td>
+            <td><button id="cinco" class="btn btn-num">5</button></td>
+            <td><button id="seis" class="btn btn-num">6</button></td>
+            <td><button id="multiplicacion" class="btn btn-op">×</button></td>
+        </tr>
+        <tr>
+            <td><button id="uno" class="btn btn-num">1</button></td>
+            <td><button id="dos" class="btn btn-num">2</button></td>
+            <td><button id="tres" class="btn btn-num">3</button></td>
+            <td><button id="resta" class="btn btn-op">−</button></td>
+        </tr>
+        <tr>
+            <td><button id="cero" class="btn btn-num">0</button></td>
+            <td><button id="punto" class="btn btn-num">.</button></td>
+            <td><button id="igual" class="btn btn-igual">=</button></td>
+            <td><button id="suma" class="btn btn-op">+</button></td>
+        </tr>
+    </table>
+    
+    <script src="js.js"></script>
+</body>
+</html>
